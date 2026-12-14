@@ -1,0 +1,978 @@
+{
+ "unique_skills": 62,
+ "data_rows": 81,
+ "skills": [
+  {
+   "skill": "cinematic-film",
+   "slash": "/cinematic-film",
+   "triggers": [
+    "Make a cinematic documentary about…",
+    "Make a narrated cinematic film about our product"
+   ],
+   "remarks": [
+    "Moh4696",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "Moh4696"
+  },
+  {
+   "skill": "animated-chart",
+   "slash": "/animated-chart",
+   "triggers": [
+    "Animate my chart",
+    "Make an animated chart for LinkedIn"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "apple-launch-film",
+   "slash": "/apple-launch-film",
+   "triggers": [
+    "Make an Apple-style launch video",
+    "Make an Apple-style launch film"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "brand-intake",
+   "slash": "/brand-intake",
+   "triggers": [
+    "Set up my brand",
+    "Set up my brand for these video skills"
+   ],
+   "remarks": [
+    "charlie947; run first for that pack",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "intake",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "launch-video",
+   "slash": "/launch-video",
+   "triggers": [
+    "Make a product launch video",
+    "Make a 30-45s product launch video"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 3,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "loop-cover",
+   "slash": "/loop-cover",
+   "triggers": [
+    "Make my cover a looping GIF",
+    "Turn this cover into a looping video"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "milestone-reveal",
+   "slash": "/milestone-reveal",
+   "triggers": [
+    "Celebrate 10k followers",
+    "Celebrate 10k users with a short clip"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "model-showdown",
+   "slash": "/model-showdown",
+   "triggers": [
+    "Compare three AI models in a video",
+    "Compare three AI models on one motion brief"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "motion-brief-writer",
+   "slash": "/motion-brief-writer",
+   "triggers": [
+    "Write me a motion brief",
+    "Turn my rough idea into a motion brief"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "intake",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "motion-effects",
+   "slash": "/motion-effects",
+   "triggers": [
+    "Build a chart morph effect",
+    "Apply a premium motion effect"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "effects",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "motion-prompt-writer",
+   "slash": "/motion-prompt-writer",
+   "triggers": [
+    "Write me a Motion prompt",
+    "Write a Claude Motion prompt"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "intake",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "newsletter-promo",
+   "slash": "/newsletter-promo",
+   "triggers": [
+    "Make a promo for my newsletter",
+    "Make a promo video for this newsletter"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "reel-export",
+   "slash": "/reel-export",
+   "triggers": [
+    "Make this a vertical reel",
+    "Turn this video into a vertical reel"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "delivery",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "reference-to-motion",
+   "slash": "/reference-to-motion",
+   "triggers": [
+    "Make something like this video",
+    "Turn this reference into a scene-by-scene plan"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "intake",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "title-sequence-3d",
+   "slash": "/title-sequence-3d",
+   "triggers": [
+    "Make a 3D title intro",
+    "Make a cinematic 3D title sequence"
+   ],
+   "remarks": [
+    "charlie947",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [],
+   "source": "charlie947"
+  },
+  {
+   "skill": "vox-explainer",
+   "slash": "/vox-explainer",
+   "triggers": [
+    "Make a Vox-style explainer"
+   ],
+   "remarks": [
+    "charlie947; Codex: $ only",
+    "Refreshed"
+   ],
+   "rows": 2,
+   "role": "producer",
+   "dependencies": [
+    "Codex: $ invocation only (per table)"
+   ],
+   "source": "charlie947"
+  },
+  {
+   "skill": "motion-video-director",
+   "slash": "/motion-video-director",
+   "triggers": [
+    "Direct and edit a reel for me"
+   ],
+   "remarks": [
+    "mattypark; may need ElevenLabs"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "ElevenLabs (voice)"
+   ],
+   "source": "mattypark"
+  },
+  {
+   "skill": "remotion-motion-graphics",
+   "slash": "/remotion-motion-graphics",
+   "triggers": [
+    "Make a lower third in Remotion"
+   ],
+   "remarks": [
+    "fernandokaraka"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "fernandokaraka"
+  },
+  {
+   "skill": "remotion-motion-designer",
+   "slash": "/remotion-motion-designer",
+   "triggers": [
+    "Animate a brand reveal"
+   ],
+   "remarks": [
+    "myceldigital"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "myceldigital"
+  },
+  {
+   "skill": "motion",
+   "slash": "/motion",
+   "triggers": [
+    "Make a product promo animation"
+   ],
+   "remarks": [
+    "risingjerry; instructions in Chinese"
+   ],
+   "rows": 1,
+   "role": "engine",
+   "dependencies": [
+    "Instructions written in Chinese"
+   ],
+   "source": "risingjerry"
+  },
+  {
+   "skill": "remotion-best-practices",
+   "slash": "/remotion-best-practices",
+   "triggers": [
+    "Help with my Remotion code",
+    "Help me with this Remotion project"
+   ],
+   "remarks": [
+    "remotion-dev; already installed, refreshed",
+    "Entry point for the Remotion skills"
+   ],
+   "rows": 2,
+   "role": "engine",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-captions",
+   "slash": "/remotion-captions",
+   "triggers": [
+    "Add animated captions"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-create",
+   "slash": "/remotion-create",
+   "triggers": [
+    "Create a new Remotion video"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "engine",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-docs",
+   "slash": "/remotion-docs",
+   "triggers": [
+    "Search the Remotion docs"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-elements",
+   "slash": "/remotion-elements",
+   "triggers": [
+    "Add a title element"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-interactivity",
+   "slash": "/remotion-interactivity",
+   "triggers": [
+    "Make layers editable in Studio"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-license",
+   "slash": "/remotion-license",
+   "triggers": [
+    "Do I need a Remotion license?"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-maps",
+   "slash": "/remotion-maps",
+   "triggers": [
+    "Animate a route on a map"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-markup",
+   "slash": "/remotion-markup",
+   "triggers": [
+    "Improve this animation's effects"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-multimedia",
+   "slash": "/remotion-multimedia",
+   "triggers": [
+    "Process media with Mediabunny"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-render",
+   "slash": "/remotion-render",
+   "triggers": [
+    "Render the video"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "delivery",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-saas",
+   "slash": "/remotion-saas",
+   "triggers": [
+    "Build a video app with Remotion"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-studio",
+   "slash": "/remotion-studio",
+   "triggers": [
+    "Preview my video"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "delivery",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "remotion-upgrade",
+   "slash": "/remotion-upgrade",
+   "triggers": [
+    "Upgrade Remotion"
+   ],
+   "remarks": [
+    "remotion-dev"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check"
+   ],
+   "source": "remotion-dev"
+  },
+  {
+   "skill": "hyperframes",
+   "slash": "/hyperframes",
+   "triggers": [
+    "Make a video with HyperFrames",
+    "Make a video from this page with HyperFrames"
+   ],
+   "remarks": [
+    "heygen-com; start here",
+    "Read this one first for HyperFrames"
+   ],
+   "rows": 2,
+   "role": "engine",
+   "dependencies": [
+    "Node.js + HyperFrames"
+   ],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "hyperframes-cli",
+   "slash": "/hyperframes-cli",
+   "triggers": [
+    "Render my HyperFrames project"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "delivery",
+   "dependencies": [
+    "Node.js + HyperFrames"
+   ],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "hyperframes-registry",
+   "slash": "/hyperframes-registry",
+   "triggers": [
+    "Add a glitch transition"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [
+    "Node.js + HyperFrames"
+   ],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "media-use",
+   "slash": "/media-use",
+   "triggers": [
+    "Add music and a voiceover"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "figma",
+   "slash": "/figma",
+   "triggers": [
+    "Use this Figma design in my video"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "remotion-to-hyperframes",
+   "slash": "/remotion-to-hyperframes",
+   "triggers": [
+    "Convert this to HyperFrames"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "Node.js + Remotion; Remotion licence check",
+    "Node.js + HyperFrames"
+   ],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "reverse-any-video",
+   "slash": "/reverse-any-video",
+   "triggers": [
+    "Recreate this video"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "intake",
+   "dependencies": [],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "slideshow",
+   "slash": "/slideshow",
+   "triggers": [
+    "Build a presentation deck"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "style-sampling",
+   "slash": "/style-sampling",
+   "triggers": [
+    "Make an episode in this style"
+   ],
+   "remarks": [
+    "heygen-com"
+   ],
+   "rows": 1,
+   "role": "intake",
+   "dependencies": [],
+   "source": "heygen-com"
+  },
+  {
+   "skill": "ffmpeg-skill",
+   "slash": "/ffmpeg-skill",
+   "triggers": [
+    "Trim and caption this MP4"
+   ],
+   "remarks": [
+    "npm; edits files"
+   ],
+   "rows": 1,
+   "role": "delivery",
+   "dependencies": [
+    "ffmpeg binary; edits files in place"
+   ],
+   "source": "npm"
+  },
+  {
+   "skill": "ffmpeg",
+   "slash": "/ffmpeg",
+   "triggers": [
+    "Give me an ffmpeg command to…"
+   ],
+   "remarks": [
+    "n0an; header repaired"
+   ],
+   "rows": 1,
+   "role": "delivery",
+   "dependencies": [
+    "ffmpeg binary"
+   ],
+   "source": "n0an"
+  },
+  {
+   "skill": "video-keyframes",
+   "slash": "/video-keyframes",
+   "triggers": [
+    "Pull frames from this video"
+   ],
+   "remarks": [
+    "Paldom; Codex: $ only"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Codex: $ invocation only"
+   ],
+   "source": "Paldom"
+  },
+  {
+   "skill": "video-notes",
+   "slash": "/video-notes",
+   "triggers": [
+    "Turn this video into notes"
+   ],
+   "remarks": [
+    "Paldom; Codex: $ only"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Codex: $ invocation only"
+   ],
+   "source": "Paldom"
+  },
+  {
+   "skill": "video-transcribe",
+   "slash": "/video-transcribe",
+   "triggers": [
+    "Transcribe this YouTube video"
+   ],
+   "remarks": [
+    "Paldom; Codex: $ only"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Codex: $ invocation only"
+   ],
+   "source": "Paldom"
+  },
+  {
+   "skill": "yt-dlp",
+   "slash": "/yt-dlp",
+   "triggers": [
+    "Download the audio from this link"
+   ],
+   "remarks": [
+    "helix4u; Codex: $ only"
+   ],
+   "rows": 1,
+   "role": "media",
+   "dependencies": [
+    "Codex: $ invocation only"
+   ],
+   "source": "helix4u"
+  },
+  {
+   "skill": "motionmaxxing",
+   "slash": "/motionmaxxing",
+   "triggers": [
+    "Make a brand sting from my website"
+   ],
+   "remarks": [
+    "Tejashmakwana; may need ElevenLabs"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "ElevenLabs (voice)"
+   ],
+   "source": "Tejashmakwana"
+  },
+  {
+   "skill": "flyer-animator",
+   "slash": "/flyer-animator",
+   "triggers": [
+    "Animate this flyer"
+   ],
+   "remarks": [
+    "From the V2 file; adds the zoom tour"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "flyer-animator-v1",
+   "slash": "/flyer-animator-v1",
+   "triggers": [
+    "Animate this flyer with V1"
+   ],
+   "remarks": [
+    "From the V1 file; renamed"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "saas-animation",
+   "slash": "/saas-animation",
+   "triggers": [
+    "Make a product launch animation for my app"
+   ],
+   "remarks": [
+    "From the v2 file; shows a storyboard for approval first"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "gsap-core",
+   "slash": "/gsap-core",
+   "triggers": [
+    "Animate these cards with GSAP"
+   ],
+   "remarks": [
+    "8 official GSAP skills"
+   ],
+   "rows": 1,
+   "role": "engine",
+   "dependencies": [
+    "GSAP library"
+   ],
+   "source": ""
+  },
+  {
+   "skill": "video_toolkit",
+   "slash": "/video_toolkit",
+   "triggers": [
+    "Make an explainer from this brief"
+   ],
+   "remarks": [
+    "Needs the agent-video-toolkit server"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "agent-video-toolkit server"
+   ],
+   "source": ""
+  },
+  {
+   "skill": "frontend-design",
+   "slash": "/frontend-design",
+   "triggers": [
+    "Design a distinctive landing page"
+   ],
+   "remarks": [
+    "Refreshed"
+   ],
+   "rows": 1,
+   "role": "effects",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "grill-me",
+   "slash": "/grill-me",
+   "triggers": [
+    "(manual only)"
+   ],
+   "remarks": [
+    "New. Starts grilling"
+   ],
+   "rows": 1,
+   "role": "intake",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "grilling",
+   "slash": "/grilling",
+   "triggers": [
+    "Grill me on this plan"
+   ],
+   "remarks": [
+    "New"
+   ],
+   "rows": 1,
+   "role": "intake",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "agent-browser",
+   "slash": "/agent-browser",
+   "triggers": [
+    "Open this site and click through the signup"
+   ],
+   "remarks": [
+    "Refreshed. Its CLI is present"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [
+    "agent-browser CLI"
+   ],
+   "source": ""
+  },
+  {
+   "skill": "find-skills",
+   "slash": "/find-skills",
+   "triggers": [
+    "Is there a skill for PDF forms?"
+   ],
+   "remarks": [
+    "Refreshed"
+   ],
+   "rows": 1,
+   "role": "utility",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "motion-kit",
+   "slash": "/motion-kit",
+   "triggers": [
+    "Make a code-drawn kinetic typography film"
+   ],
+   "remarks": [
+    "New. This is Every Frame is Code"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [],
+   "source": ""
+  },
+  {
+   "skill": "video-shotcraft",
+   "slash": "/video-shotcraft",
+   "triggers": [
+    "Make a cinematic product video from my web app"
+   ],
+   "remarks": [
+    "New. Each video project needs npm install"
+   ],
+   "rows": 1,
+   "role": "producer",
+   "dependencies": [
+    "npm install per project"
+   ],
+   "source": ""
+  }
+ ]
+}

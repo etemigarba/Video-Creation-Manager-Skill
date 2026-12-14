@@ -1,0 +1,520 @@
+{
+  "note": "Routes are derived from each skill's trigger phrases and remarks in the user's installed-skills table. Before first use of a route, read the chosen skills' SKILL.md files and correct this file if a skill's actual scope differs.",
+  "routes": [
+    {
+      "type": "Cinematic film / movie",
+      "keywords": [
+        "cinematic",
+        "film",
+        "movie",
+        "short film",
+        "narrated film",
+        "trailer"
+      ],
+      "primary": "cinematic-film",
+      "engine": "Engine used by cinematic-film (confirm in its SKILL.md)",
+      "required": [
+        "brand-intake",
+        "motion-brief-writer",
+        "media-use",
+        "remotion-captions"
+      ],
+      "optional": [
+        "title-sequence-3d",
+        "reference-to-motion",
+        "video-shotcraft",
+        "style-sampling"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill",
+        "reel-export"
+      ]
+    },
+    {
+      "type": "Documentary",
+      "keywords": [
+        "documentary",
+        "docuseries",
+        "history of",
+        "story of",
+        "investigation"
+      ],
+      "primary": "cinematic-film",
+      "engine": "Engine used by cinematic-film (confirm in its SKILL.md)",
+      "required": [
+        "motion-brief-writer",
+        "media-use",
+        "remotion-captions"
+      ],
+      "optional": [
+        "video-transcribe",
+        "yt-dlp",
+        "video-keyframes",
+        "video-notes",
+        "remotion-maps",
+        "animated-chart"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Flyer animation",
+      "keywords": [
+        "flyer",
+        "poster to video",
+        "event flyer",
+        "animate this flyer",
+        "leaflet"
+      ],
+      "primary": "flyer-animator",
+      "engine": "Engine used by flyer-animator (confirm in its SKILL.md)",
+      "required": [],
+      "optional": [
+        "brand-intake",
+        "media-use",
+        "loop-cover"
+      ],
+      "delivery": [
+        "reel-export",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "General animation / brand reveal",
+      "keywords": [
+        "animation",
+        "animate",
+        "brand reveal",
+        "logo reveal",
+        "logo animation"
+      ],
+      "primary": "remotion-motion-designer",
+      "engine": "Remotion (remotion-best-practices)",
+      "required": [
+        "brand-intake",
+        "remotion-best-practices"
+      ],
+      "optional": [
+        "motion-effects",
+        "remotion-markup",
+        "gsap-core",
+        "media-use"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Motion graphics (lower thirds, overlays, kinetic type)",
+      "keywords": [
+        "motion graphics",
+        "lower third",
+        "overlay",
+        "kinetic typography",
+        "kinetic type",
+        "callout",
+        "title element"
+      ],
+      "primary": "remotion-motion-graphics",
+      "engine": "Remotion (remotion-best-practices)",
+      "required": [
+        "remotion-best-practices",
+        "remotion-elements"
+      ],
+      "optional": [
+        "motion-kit",
+        "motion-effects",
+        "remotion-markup",
+        "hyperframes-registry"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Animated infographic / data chart",
+      "keywords": [
+        "infographic",
+        "chart",
+        "graph",
+        "data",
+        "statistics",
+        "dashboard video",
+        "map route"
+      ],
+      "primary": "animated-chart",
+      "engine": "Engine used by animated-chart (confirm in its SKILL.md)",
+      "required": [
+        "motion-brief-writer"
+      ],
+      "optional": [
+        "motion-effects",
+        "remotion-maps",
+        "media-use",
+        "remotion-captions"
+      ],
+      "delivery": [
+        "remotion-render",
+        "reel-export",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Ad / commercial",
+      "keywords": [
+        "ad",
+        "advert",
+        "commercial",
+        "promo",
+        "brand sting",
+        "sting",
+        "tvc",
+        "spot"
+      ],
+      "primary": "remotion-motion-designer",
+      "engine": "Remotion (remotion-best-practices)",
+      "required": [
+        "brand-intake",
+        "motion-brief-writer",
+        "media-use",
+        "remotion-captions"
+      ],
+      "optional": [
+        "motionmaxxing",
+        "video-shotcraft",
+        "newsletter-promo",
+        "motion",
+        "motion-effects"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill",
+        "reel-export"
+      ]
+    },
+    {
+      "type": "Product launch",
+      "keywords": [
+        "product launch",
+        "launch video",
+        "launch film",
+        "release video",
+        "announce",
+        "new feature",
+        "app launch"
+      ],
+      "primary": "launch-video",
+      "engine": "Engine used by launch-video (confirm in its SKILL.md)",
+      "required": [
+        "brand-intake",
+        "media-use"
+      ],
+      "optional": [
+        "apple-launch-film",
+        "saas-animation",
+        "video-shotcraft",
+        "title-sequence-3d",
+        "remotion-captions"
+      ],
+      "delivery": [
+        "remotion-render",
+        "reel-export",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Explainer",
+      "keywords": [
+        "explainer",
+        "explain",
+        "how it works",
+        "vox",
+        "tutorial",
+        "walkthrough",
+        "educational"
+      ],
+      "primary": "vox-explainer",
+      "engine": "Engine used by vox-explainer (confirm in its SKILL.md)",
+      "required": [
+        "motion-brief-writer",
+        "media-use",
+        "remotion-captions"
+      ],
+      "optional": [
+        "video_toolkit",
+        "animated-chart",
+        "remotion-maps"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Motion poster",
+      "keywords": [
+        "motion poster",
+        "animated poster",
+        "cinemagraph",
+        "living poster",
+        "animated cover"
+      ],
+      "primary": "loop-cover",
+      "engine": "Engine used by loop-cover (confirm in its SKILL.md)",
+      "required": [
+        "brand-intake"
+      ],
+      "optional": [
+        "motion-effects",
+        "flyer-animator",
+        "find-skills"
+      ],
+      "delivery": [
+        "ffmpeg-skill",
+        "reel-export"
+      ],
+      "gap": "No installed skill is dedicated to motion posters. loop-cover covers looping covers; if the brief needs parallax, layered depth or a cinemagraph, run the gap check with find-skills."
+    },
+    {
+      "type": "Title sequence",
+      "keywords": [
+        "title sequence",
+        "opening titles",
+        "3d title",
+        "intro",
+        "credits"
+      ],
+      "primary": "title-sequence-3d",
+      "engine": "Engine used by title-sequence-3d (confirm in its SKILL.md)",
+      "required": [
+        "brand-intake"
+      ],
+      "optional": [
+        "media-use",
+        "motion-effects"
+      ],
+      "delivery": [
+        "remotion-render",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Social reel / short",
+      "keywords": [
+        "reel",
+        "short",
+        "tiktok",
+        "vertical",
+        "story",
+        "9:16",
+        "instagram"
+      ],
+      "primary": "motion-video-director",
+      "engine": "Engine used by motion-video-director (confirm in its SKILL.md)",
+      "required": [
+        "remotion-captions",
+        "reel-export"
+      ],
+      "optional": [
+        "milestone-reveal",
+        "newsletter-promo",
+        "loop-cover",
+        "media-use"
+      ],
+      "delivery": [
+        "reel-export",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Presentation slides (video)",
+      "keywords": [
+        "presentation",
+        "slides",
+        "slideshow",
+        "deck",
+        "keynote",
+        "webinar"
+      ],
+      "primary": "slideshow",
+      "engine": "HyperFrames (hyperframes)",
+      "required": [
+        "hyperframes"
+      ],
+      "optional": [
+        "animated-chart",
+        "media-use",
+        "figma",
+        "hyperframes-registry"
+      ],
+      "delivery": [
+        "hyperframes-cli",
+        "ffmpeg-skill"
+      ]
+    },
+    {
+      "type": "Pitch deck video",
+      "keywords": [
+        "pitch deck",
+        "investor",
+        "pitch",
+        "fundraising",
+        "demo day"
+      ],
+      "primary": "slideshow",
+      "engine": "HyperFrames (hyperframes)",
+      "required": [
+        "hyperframes",
+        "brand-intake",
+        "media-use"
+      ],
+      "optional": [
+        "grilling",
+        "animated-chart",
+        "motion-brief-writer",
+        "figma"
+      ],
+      "delivery": [
+        "hyperframes-cli",
+        "ffmpeg-skill"
+      ]
+    }
+  ],
+  "specials": [
+    {
+      "when": "User supplies a reference video and wants the same look or structure",
+      "use": [
+        "reference-to-motion",
+        "reverse-any-video",
+        "style-sampling"
+      ],
+      "rule": "reference-to-motion for a scene-by-scene plan; reverse-any-video to rebuild the video itself; style-sampling to make a new episode in an existing style.",
+      "keywords": [
+        "like this video",
+        "reference video",
+        "recreate",
+        "same style",
+        "in this style",
+        "copy this"
+      ]
+    },
+    {
+      "when": "Milestone celebration (followers, users, revenue)",
+      "use": [
+        "milestone-reveal"
+      ],
+      "keywords": [
+        "milestone",
+        "followers",
+        "subscribers",
+        "celebrate"
+      ]
+    },
+    {
+      "when": "Newsletter promotion",
+      "use": [
+        "newsletter-promo"
+      ],
+      "keywords": [
+        "newsletter"
+      ]
+    },
+    {
+      "when": "Comparing AI models on one brief",
+      "use": [
+        "model-showdown"
+      ],
+      "keywords": [
+        "compare models",
+        "ai models",
+        "model comparison",
+        "showdown"
+      ]
+    },
+    {
+      "when": "Code-drawn kinetic typography film",
+      "use": [
+        "motion-kit"
+      ],
+      "keywords": [
+        "kinetic typography",
+        "kinetic type",
+        "code-drawn"
+      ]
+    },
+    {
+      "when": "Cinematic product video captured from a live web app",
+      "use": [
+        "video-shotcraft",
+        "agent-browser"
+      ],
+      "keywords": [
+        "web app",
+        "webapp",
+        "from my app",
+        "screen capture",
+        "product tour"
+      ]
+    },
+    {
+      "when": "Brand sting generated from a website URL",
+      "use": [
+        "motionmaxxing"
+      ],
+      "keywords": [
+        "brand sting",
+        "from my website",
+        "website url"
+      ]
+    },
+    {
+      "when": "Video product or app built on Remotion",
+      "use": [
+        "remotion-saas",
+        "remotion-interactivity"
+      ],
+      "keywords": [
+        "video app",
+        "video saas",
+        "template editor",
+        "remotion app"
+      ]
+    },
+    {
+      "when": "Figma designs supplied",
+      "use": [
+        "figma"
+      ],
+      "keywords": [
+        "figma"
+      ]
+    },
+    {
+      "when": "Request is vague or high-stakes and the plan needs stress-testing",
+      "use": [
+        "grilling",
+        "grill-me"
+      ],
+      "keywords": [
+        "stress-test",
+        "grill",
+        "challenge my plan"
+      ]
+    }
+  ],
+  "tie_breaks": [
+    "flyer-animator vs flyer-animator-v1: use flyer-animator (V2, adds the zoom tour). Use flyer-animator-v1 only when the user asks for V1 or V2 fails on the input.",
+    "launch-video vs apple-launch-film vs saas-animation vs video-shotcraft: launch-video for a standard 30-45 s product launch; apple-launch-film when the user asks for an Apple-style, minimal premium film; saas-animation for a software app launch that needs a storyboard approved first; video-shotcraft when footage should be captured from a running web app.",
+    "Ad / commercial: remotion-motion-designer by default; motionmaxxing for a short brand sting built from a website; video-shotcraft for web-app product ads; newsletter-promo for newsletters; motion only when the user can work with its Chinese-language instructions.",
+    "Explainer: vox-explainer by default; video_toolkit when the agent-video-toolkit server is available and the user supplies a written brief.",
+    "Remotion vs HyperFrames: follow the engine the primary producer uses. Otherwise choose HyperFrames when the source is a web page or HTML, or the user names it; choose Remotion for React codebases, data-driven or parameterised renders, and Remotion captions. Do not mix engines in one composition; convert with remotion-to-hyperframes only on request.",
+    "ffmpeg-skill vs ffmpeg: ffmpeg-skill when files must actually be edited (trim, caption, transcode); ffmpeg when the user wants the command explained or written.",
+    "grilling vs grill-me: grilling is triggered automatically; grill-me runs only when the user types /grill-me.",
+    "Render step: remotion-render applies only to Remotion compositions and hyperframes-cli only to HyperFrames projects. When the producer skill renders its own output, use its render step and keep ffmpeg-skill and reel-export for finishing."
+  ]
+}
